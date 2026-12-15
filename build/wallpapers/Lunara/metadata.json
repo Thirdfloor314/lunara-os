@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Lunara OS"
+            }
+        ],
+        "Id": "Lunara",
+        "License": "CC-BY-SA-4.0",
+        "Name": "Lunara"
+    }
+}

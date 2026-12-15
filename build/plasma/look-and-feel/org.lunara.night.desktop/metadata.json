@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Lunara OS"
+            }
+        ],
+        "Category": "",
+        "Description": "Lunara OS: basalt night, harvest-gold accent, moon-phase window buttons",
+        "Id": "org.lunara.night.desktop",
+        "License": "GPL-2.0-or-later",
+        "Name": "Lunara Night",
+        "Version": "1.0",
+        "Website": ""
+    }
+}

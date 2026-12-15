@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Lunara OS"
+            }
+        ],
+        "Category": "",
+        "Description": "Lunara OS: lunar-dust daylight with the daytime moon",
+        "Id": "org.lunara.day.desktop",
+        "License": "GPL-2.0-or-later",
+        "Name": "Lunara Day",
+        "Version": "1.0",
+        "Website": ""
+    }
+}

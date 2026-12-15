@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Theme",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Lunara OS"
+            }
+        ],
+        "Category": "",
+        "Description": "Rounded, moonlit Plasma style for Lunara OS. Follows the active colour scheme.",
+        "EnabledByDefault": true,
+        "Id": "lunara",
+        "License": "LGPL-2.0-or-later",
+        "Name": "Lunara",
+        "Version": "1.0",
+        "Website": ""
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

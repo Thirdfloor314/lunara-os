@@ -1,0 +1,8 @@
+# personal desktop snapshot taken before Lunara was applied - never publish
+backups/
+
+# screenshot harness scratch
+.sandbox/
+
+__pycache__/
+*.pyc

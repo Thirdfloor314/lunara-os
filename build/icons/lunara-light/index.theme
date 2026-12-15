@@ -1,0 +1,36 @@
+[Icon Theme]
+Name=Lunara Light
+Comment=Breeze icons with the Lunara OS mark; folders follow the gold accent
+Inherits=breeze,hicolor
+Example=folder
+FollowsColorScheme=true
+DisplayDepth=32
+Directories=scalable/apps,scalable/places,symbolic/apps,symbolic/places
+
+[scalable/apps]
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Applications
+
+[scalable/places]
+Size=48
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Places
+
+[symbolic/apps]
+Size=16
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Applications
+
+[symbolic/places]
+Size=16
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Places

@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "KWin/Aurorae",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Lunara OS"
+            }
+        ],
+        "Category": "Plasma 6 Window Decorations",
+        "Description": "Moon-phase window buttons for Lunara OS",
+        "EnabledByDefault": true,
+        "Id": "Lunara-Day",
+        "License": "GPL-3.0-or-later",
+        "Name": "Lunara Day",
+        "Version": "1.0"
+    }
+}

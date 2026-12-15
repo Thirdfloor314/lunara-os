@@ -1,0 +1,4 @@
+[Icon Theme]
+Name=Lunara Cursors
+Comment=Moonlit cursors for Lunara OS; busy cursors cycle the lunar phases
+Inherits=breeze_cursors
